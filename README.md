@@ -32,27 +32,6 @@ This project uses the Olist Brazilian E-Commerce Public Dataset from Kaggle.
 - `products_dataset`
 - `product_category_name_translation`
 
-**Key Columns:**
-
-- **Orders:**
-  - `order_id`
-  - `order_status`
-  - `order_purchase_timestamp`
-  - `order_approved_at`
-
-- **Order Items:**
-  - `order_id`
-  - `order_item_id`
-  - `product_id`
-
-- **Products:**
-  - `product_id`
-  - `product_category_name`
-
-- **Product Category Translation:**
-  - `product_category_name`
-  - `product_category_name_english`
-
 **Data Scope:**
 - Order status distribution includes all orders to describe the distribution of order statuses.
 - Purchase-to-approval time is calculated from `order_purchase_timestamp` to `order_approved_at` and grouped by order status.
