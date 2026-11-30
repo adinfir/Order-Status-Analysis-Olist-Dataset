@@ -88,7 +88,7 @@ The dashboard brings together the main findings from this analysis, covering ord
 
 ### Interactive Dashboard
 
-**[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/adin4572/viz/DashboardOrderstatusanalysis/DashboardOrderStatusAnalysis)**
+**[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/adin4572/viz/DashboardProductAnalysis_17939753980200/DashboardProductAnalysis)**
 
 ### Dashboard Screenshot
 
