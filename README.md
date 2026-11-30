@@ -1,5 +1,3 @@
-# Order Status Analysis Olist Dataset
-Analysis order status from dataset Olist
 # Olist E-Commerce — Order Status Analysis
 
 ## Project Overview
